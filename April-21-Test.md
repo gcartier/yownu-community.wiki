@@ -18,7 +18,7 @@ In the welcome screen, press the Multiplayer button and then the New button
 * Avatar Name: Avatar names are not validated at the moment. Please use only filesystem friendly characters.
 
 Server crashes:
-* Should the server crash simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
+* Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
 
 Bugs, ideas, suggestions, ...:
 * During the test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
