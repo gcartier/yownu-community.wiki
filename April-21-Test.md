@@ -11,7 +11,7 @@ Download:
 
 Logging in:
 
-In the welcome screen, press the Multiplayer button and then New
+In the welcome screen, press the Multiplayer button and then the New button
 * Server Name: anything you want
 * Server Address: 144.172.186.70
 * Server Port: 50000
