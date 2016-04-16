@@ -9,6 +9,13 @@ Download:
 * Windows: https://drive.google.com/open?id=0B5Pn4h5wUvdhWjFsekdNaEpwQWc
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
+Logging in:
+* In the welcome screen, press the Multiplayer button and then New
+* Server Name: anything you want
+* Server Address: 144.172.186.70
+* Server Port: 50000
+* Avatar Name: Avatar names are not validated at the moment. Please use only filesystem friendly characters.
+
 Server crashes:
 * Should the server crash simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
 
@@ -22,4 +29,3 @@ What to test:
 
 Notes:
 * The remote installer still has some minor quirks. Sometimes the progress bar stops before reaching the end. Relaunching the installer usually fixes the problem.
-* Player names are not validated at the moment. Please use only filesystem friendly characters.
