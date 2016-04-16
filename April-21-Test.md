@@ -35,8 +35,9 @@ Press Create and then Connect
 Controls where highly influenced by Warcraft
 * right drag to rotate player
 * left drag to move camera independently
-* Q E to strafe
-* A D to rotate
+* W S to move forward and backward
+* Q E to strafe left and right
+* A D to rotate left and right
 * control left drag to add blocks
 * alt left drag to delete blocks
 * control-alt drag to change blocks
@@ -45,6 +46,8 @@ This said, efforts where made to make it more minecraft friendly
 * right click add block
 * left click delete block
 * while rotating the player by right drag, A D can be used to strafe
+* shift mouse wheel to zoom in and out keeping mouse wheel to scroll belt
+* R to open inventory
 
 A full minecraft mode is also planned
 
