@@ -2,7 +2,7 @@
 
 #### Agreement
 
-**At this stage Yownu is not ready to be shared publicly, especially since for development purposes it currently contains copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.**
+At this stage Yownu is not ready to be shared publicly, especially since for development purposes it currently contains copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.
 
 #### Download
 * Mac: https://drive.google.com/open?id=0B5Pn4h5wUvdhbXo4azVpSTZOMEU
