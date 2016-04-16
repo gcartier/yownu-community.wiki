@@ -9,6 +9,10 @@ Download:
 * Windows: https://drive.google.com/open?id=0B5Pn4h5wUvdhWjFsekdNaEpwQWc
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
+Bugs, ideas, suggestions, ...:
+* During the open test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
+* You can also send email to gucartier@gmail.com.
+
 Notes:
 * The remote installer still has some minor quirks. Sometimes the progress bar stops before reaching the end. Relaunching the installer usually fixes the problem.
 * Player names are not validated at the moment. Please use only filesystem friendly characters.
