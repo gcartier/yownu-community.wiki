@@ -11,7 +11,7 @@
 
 #### Logging in:
 
-In the welcome screen, press the Multiplayer button and then the New button
+In the welcome screen, press Multiplayer and then New
 * Server Name: anything you want
 * Server Address: 144.172.186.70
 * Server Port: 50000
