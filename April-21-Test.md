@@ -19,16 +19,16 @@ In the welcome screen, press the Multiplayer button and then the New button
 
 Press Create and then Connect
 
-### Server crashes:
+#### Server crashes:
 * Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
 
-### Bugs, ideas, suggestions, ...:
+#### Bugs, ideas, suggestions, ...:
 * During the test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
 * You can also send email to gucartier@gmail.com.
 * If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know I'll add you as collaborator.
 
-### What to test:
+#### What to test:
 * Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively.
 
-### Notes:
+#### Notes:
 * The remote installer still has some minor quirks. Sometimes the progress bar stops before reaching the end. Relaunching the installer usually fixes the problem.
