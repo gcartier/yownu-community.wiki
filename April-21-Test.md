@@ -23,7 +23,7 @@ Press Create and then Connect
 * Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, this page will be used to communicate what is happening.
 
 #### Bugs, ideas, suggestions, ...:
-* During the test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
+* During the test, simply use in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
 * You can also send email to gucartier@gmail.com.
 * If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know I'll add you as collaborator.
 
