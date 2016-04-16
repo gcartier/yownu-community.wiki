@@ -24,7 +24,7 @@ Press Create and then Connect
 
 #### Bugs, ideas, suggestions, ...:
 * During the test, simply use in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
-* If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know I'll add you as collaborator.
+* If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know and I'll add you as collaborator.
 * You can also send email to gucartier@gmail.com.
 
 #### What to test:
