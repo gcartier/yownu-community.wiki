@@ -24,8 +24,8 @@ Press Create and then Connect
 
 #### Bugs, ideas, suggestions, ...:
 * During the test, simply use in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
-* You can also send email to gucartier@gmail.com.
 * If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know I'll add you as collaborator.
+* You can also send email to gucartier@gmail.com.
 
 #### What to test:
 * Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively.
