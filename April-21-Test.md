@@ -1,15 +1,15 @@
 ### Welcome to the first Yownu open test!
 
-#### Agreement:
+#### Agreement
 
 **At this stage Yownu is not ready to be shared publicly, especially since for development purposes it currently contains copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.**
 
-#### Download:
+#### Download
 * Mac: https://drive.google.com/open?id=0B5Pn4h5wUvdhbXo4azVpSTZOMEU
 * Windows: https://drive.google.com/open?id=0B5Pn4h5wUvdhWjFsekdNaEpwQWc
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
-#### Logging in:
+#### Logging in
 
 In the welcome screen, press Multiplayer and then New
 * Server Name: anything you want
@@ -19,18 +19,18 @@ In the welcome screen, press Multiplayer and then New
 
 Press Create and then Connect
 
-#### Server crashes:
+#### Server crashes
 * Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, this page will be used to communicate what is happening.
 
-#### Bugs, ideas, suggestions, ...:
+#### Bugs, ideas, suggestions, ...
 * During the test, simply use in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
 * If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know and I'll add you as collaborator.
 * You can also send email to gucartier@gmail.com.
 
-#### What to test:
+#### What to test
 * Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively.
 
-#### For Minecrafters:
+#### For Minecrafters
 
 Controls where highly influenced by Warcraft
 * right drag to rotate player
@@ -51,5 +51,5 @@ This said, efforts where made to make it more minecraft friendly
 
 A full minecraft mode is also planned
 
-#### Notes:
+#### Notes
 * The remote installer still has some minor quirks. Sometimes the progress bar stops before reaching the end. Relaunching the installer usually fixes the problem.
