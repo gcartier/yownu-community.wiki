@@ -1,15 +1,15 @@
-## Welcome to the first Yownu open test!
+### Welcome to the first Yownu open test!
 
 #### Agreement:
 
 **At this stage, Yownu is not ready to be shared publicly especially since for development purposes it includes copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.**
 
-### Download:
+#### Download:
 * Mac: https://drive.google.com/open?id=0B5Pn4h5wUvdhbXo4azVpSTZOMEU
 * Windows: https://drive.google.com/open?id=0B5Pn4h5wUvdhWjFsekdNaEpwQWc
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
-### Logging in:
+#### Logging in:
 
 In the welcome screen, press the Multiplayer button and then the New button
 * Server Name: anything you want
