@@ -1,6 +1,6 @@
-# Welcome to the first Yownu open test!
+## Welcome to the first Yownu open test!
 
-## Agreement:
+### Agreement:
 
 **At this stage, Yownu is not ready to be shared publicly especially since for development purposes it includes copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.**
 
