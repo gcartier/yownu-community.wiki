@@ -10,5 +10,5 @@ Download:
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
 Notes:
-* Player names are not validated at the moment. Please use only filesystem friendly characters.
 * The remote installer still has some minor quirks. Sometimes the progress bar stops before reaching the end. Relaunching the installer usually fixes the problem.
+* Player names are not validated at the moment. Please use only filesystem friendly characters.
