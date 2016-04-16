@@ -17,6 +17,8 @@ In the welcome screen, press the Multiplayer button and then the New button
 * Server Port: 50000
 * Avatar Name: Avatar names are not validated at the moment. Please use only filesystem friendly characters.
 
+Press Create and then Connect
+
 Server crashes:
 * Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
 
