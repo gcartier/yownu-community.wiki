@@ -9,8 +9,11 @@ Download:
 * Windows: https://drive.google.com/open?id=0B5Pn4h5wUvdhWjFsekdNaEpwQWc
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
+Server crashes:
+* Should the server crash simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
+
 Bugs, ideas, suggestions, ...:
-* During the open test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
+* During the test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
 * You can also send email to gucartier@gmail.com.
 
 Notes:
