@@ -2,7 +2,7 @@ Welcome to the first Yownu open test!
 
 Agreement:
 
-_At this stage, I am not ready for Yownu to be shared publicly especially since for development purposes it includes copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos._
+**At this stage, I am not ready for Yownu to be shared publicly especially since for development purposes it includes copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.**
 
 Download:
 * Mac: https://drive.google.com/open?id=0B5Pn4h5wUvdhbXo4azVpSTZOMEU
