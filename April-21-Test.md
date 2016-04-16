@@ -18,7 +18,7 @@ Bugs, ideas, suggestions, ...:
 * If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know I'll add you as collaborator.
 
 What to test:
-* Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create some universe collaboratively.
+* Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively.
 
 Notes:
 * The remote installer still has some minor quirks. Sometimes the progress bar stops before reaching the end. Relaunching the installer usually fixes the problem.
