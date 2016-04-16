@@ -20,7 +20,7 @@ In the welcome screen, press Multiplayer and then New
 Press Create and then Connect
 
 #### Server crashes:
-* Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, I will use this page to communicate what is happening.
+* Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, this page will be used to communicate what is happening.
 
 #### Bugs, ideas, suggestions, ...:
 * During the test, simply using in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
