@@ -49,6 +49,7 @@ This said, efforts where made to make it more minecraft friendly
 * left click delete block
 * while rotating the player by right drag, A D can be used to strafe
 * shift mouse wheel to zoom in and out keeping mouse wheel to scroll belt
+* A D is now used to strafe left and right
 * R to open inventory
 
 A full minecraft mode is also planned
