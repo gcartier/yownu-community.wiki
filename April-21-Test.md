@@ -1,5 +1,7 @@
 ### Welcome to the first Yownu open test!
 
+Test will be on April 21 2016 at 7h30PM
+
 #### Agreement
 
 At this stage Yownu is not ready to be shared publicly, especially since for development purposes it currently contains copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.
