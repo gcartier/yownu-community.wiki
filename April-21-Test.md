@@ -15,7 +15,7 @@ At this stage Yownu is not ready to be shared publicly, especially since for dev
 
 In the welcome screen, press Multiplayer and then New
 * Server Name: anything you want
-* Server Address: 144.172.186.70
+* Server Address: centro.iro.umontreal.ca
 * Server Port: 50000
 * Avatar Name: Avatar names are not validated at the moment. Please use only filesystem friendly characters.
 
