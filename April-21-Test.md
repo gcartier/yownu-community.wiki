@@ -30,7 +30,7 @@ Press Create and then Connect
 * You can also send email to gucartier@gmail.com.
 
 #### What to test
-* Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively. We could all start building some castle and go on from there using the chat.
+* Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively. We could start building a castle and go on from there using the chat.
 
 #### For Minecrafters
 
