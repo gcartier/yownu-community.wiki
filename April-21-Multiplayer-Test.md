@@ -29,7 +29,7 @@ Press Create and then Connect
 Should Yownu crash, try to include as much information as possible on what you where doing leading to the crash in your report.
 
 * If Gambit was able to catch an exception, then you should be in Gambit's REPL. Do a ,be command and include the output in your report.
-* Else, Jazz will try to generate a snapshot in the directory _~/.yownu/1.0.0/work/crashes_ on Mac and _C:\Home\.yownu\1.0.0\work\crashes_ on Windows. Please attach any generated snapshot to your report.
+* Else, Jazz will try to generate a snapshot in the directory _~/.yownu/1.0.0/work/crashes_ on Mac and _C:\Home\\.yownu\1.0.0\work\crashes_ on Windows. Please attach any generated snapshot to your report.
 
 Send to gucartier@gmail.com
 
