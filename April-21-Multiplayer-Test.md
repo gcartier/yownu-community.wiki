@@ -13,15 +13,16 @@ At this stage Yownu is not ready to be shared publicly, especially since for dev
 
 #### Logging in
 
-In the welcome screen, press Join Multiplayer Test, enter an avatar name and press Connect
+In the welcome screen, press Join Multiplayer Test, choose an avatar, enter your avatar's name and press Connect
 
 or
 
 Press Multiplayer and then New
+* Choose an avatar
 * Server Name: anything you want
 * Server Address: centro.iro.umontreal.ca
 * Server Port: 50000
-* Avatar Name: any name your want
+* Avatar Name: any name your want (see note below)
 
 Press Connect
 
