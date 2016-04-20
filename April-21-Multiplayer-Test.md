@@ -13,13 +13,13 @@ At this stage Yownu is not ready to be shared publicly, especially since for dev
 
 #### Logging in
 
-In the welcome screen, press Multiplayer and then New
+In the welcome screen, press Join Multiplayer Test or press Multiplayer and then New
 * Server Name: anything you want
 * Server Address: centro.iro.umontreal.ca
 * Server Port: 50000
 * Avatar Name: Avatar names are not validated at the moment. Please use only filesystem friendly characters.
 
-Press Create and then Connect
+Press Connect
 
 #### Server crashes
 * Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, this page will be used to communicate what is happening.
