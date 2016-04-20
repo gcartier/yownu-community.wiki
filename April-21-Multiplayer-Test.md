@@ -24,6 +24,15 @@ Press Create and then Connect
 #### Server crashes
 * Should the server crash, simply try to relog after a few minutes. If for some reason the server cannot be brought back up, this page will be used to communicate what is happening.
 
+#### Yownu crashes
+
+Should Yownu Crash, please include as much information as possible on what you where doing leading to the crash.
+
+* If Gambit was able to catch an exception, then you should be in Gambit's REPL. You should then do a ,be command and include the output in your report
+* Else Jazz will try to generate a snapshot in the > .yownu/1.0.0/work/crashes directory. Please attach any generated snapshot to your report.
+
+Send your report to gucartier@gmail.com
+
 #### Bugs, ideas, suggestions, ...
 * During the test, simply use in-game chat to report any bug, idea, suggestion, ... as the chat transcript will be saved to the server.
 * If you have a GitHub user and are interested in adding issues directly to the Yownu game repository, let me know and I'll add you as collaborator.
@@ -32,15 +41,6 @@ Press Create and then Connect
 #### What to test
 * Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively. We could start building a castle and go on from there using the chat.
 * For this test, focus should be on critical bugs, but please fell free to report anything you want.
-
-#### Should Yownu Crash
-
-Should Yownu Crash, please include as much information as possible on what you where doing leading to the crash.
-
-* If Gambit was able to catch an exception, then you should be in Gambit's REPL. You should then do a ,be command and include the output in your report
-* Else Jazz will try to generate a snapshot in the > .yownu/1.0.0/work/crashes directory. Please attach any generated snapshot to your report.
-
-Send your report to gucartier@gmail.com
 
 #### For Minecrafters
 
