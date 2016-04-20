@@ -31,6 +31,7 @@ Press Create and then Connect
 
 #### What to test
 * Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively. We could start building a castle and go on from there using the chat.
+* For this test, focus should be on critical bugs, but please fell free to report anything you want.
 
 #### For Minecrafters
 
