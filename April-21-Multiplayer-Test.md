@@ -33,9 +33,14 @@ Press Create and then Connect
 * Anything really, but please make a special effort to build stuff as this test is really a preparation for a school project where Yownu will be used by the students to create a universe collaboratively. We could start building a castle and go on from there using the chat.
 * For this test, focus should be on critical bugs, but please fell free to report anything you want.
 
-#### What to report
-* If Gambit was able to catch the exception, then you should be in Gambit's REPL. You should then do a ,be command and send the output.
-* Should a low-level crash occur, Jazz will try to generate a snapshot in the .yownu/1.0.0/work/crashes directory. Please attach any generated snapshot to your bug report.
+#### Should Yownu Crash
+
+Should Yownu Crash, please include as much information as possible on what you where doing leading to the crash.
+
+* If Gambit was able to catch an exception, then you should be in Gambit's REPL. You should then do a ,be command and include the output in your report
+* Else Jazz will try to generate a snapshot in the > .yownu/1.0.0/work/crashes directory. Please attach any generated snapshot to your report.
+
+Send your report to gucartier@gmail.com
 
 #### For Minecrafters
 
