@@ -7,7 +7,7 @@ Multiplayer test will be on April 25 2016 at 7h30PM
 At this stage Yownu is not ready to be shared publicly, especially since for development purposes it currently contains copyrighted material from Warcraft and Minecraft. So by downloading Yownu, you agree to not redistribute it in whole or in part, including screenshots and videos.
 
 #### Download
-* Mac: https://drive.google.com/open?id=0B5Pn4h5wUvdhbXo4azVpSTZOMEU
+* Mac: https://www.dropbox.com/s/e3lhir61g3sobkt/Yownu.dmg?dl=0
 * Windows: https://www.dropbox.com/s/8h27yjt829xcaem/Yownu%20Setup.exe?dl=0
 * Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
 
