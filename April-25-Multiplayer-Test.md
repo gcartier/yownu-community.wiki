@@ -1,6 +1,6 @@
-### Welcome to Yownu's first multiplayer test!
+### Welcome to Yownu's second multiplayer test!
 
-Multiplayer test will be on April 21 2016 at 7h30PM
+Multiplayer test will be on April 25 2016 at 7h30PM
 
 #### Agreement
 
