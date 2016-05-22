@@ -1,5 +1,8 @@
 ### Roadmap
 
+* Critters
+* Customizable UI
+
 #### Edouard
 
 * Bed
@@ -15,11 +18,15 @@
 * Serve assets (fix orb regressions and we could have a no copyright problem server)
 * Look at everything in Yownu's world that should be server side
 * Smooth interpolation of other players
+* Entities
+* Missiles
+* Inventory / chests
 * Share screen!?
 
 #### Sirius
 
 * Fix progress bar stopping bug
+* Send crashes to an amazon bucket
 
 #### Scripting
 
@@ -35,6 +42,14 @@
 
 * Constant memory sectors, areas, ...
 * Lose velocity when hitting wall to enable easy jumping on blocks
+* Port to Unix!?
+
+#### Yownu
+
+* Planets
+* Perlin
+
+#### Effects
 
 #### AeC
 
