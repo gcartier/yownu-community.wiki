@@ -67,6 +67,10 @@
 * Exceptions
 * Inspector
 
+#### Demos
+
+* Mathematical treasure hunt
+
 #### Pathing
 
 #### Generation
