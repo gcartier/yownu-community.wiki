@@ -2,6 +2,8 @@
 
 * Critters
 * Customizable UI
+* Jazz website
+* Screenshots (will give 3d block images)
 
 #### Edouard
 
@@ -20,8 +22,15 @@
 * Smooth interpolation of other players
 * Entities
 * Missiles
-* Inventory / chests
+* Inventory / chests (blocks, entities, ...)
 * Share screen!?
+* Upload all my demo zones
+* Floliage
+* Non sinking swimming
+* Some way to experiment history
+* Friends
+* Party
+* Accounts
 
 #### Sirius
 
@@ -32,6 +41,22 @@
 
 * Live / emacs mode
 * Bret victor level
+* Live evaluation
+* Live control-enter to all clients
+* Contour block-based editing
+* Console
+* Exceptions
+* Inspector
+
+#### Pathing
+
+#### Generation
+
+#### Mining / Crafting
+
+#### Assets
+
+* Everything user extensible
 
 #### Minecraft
 
@@ -48,6 +73,7 @@
 
 * Planets
 * Perlin
+* Tutorial
 
 #### Effects
 
