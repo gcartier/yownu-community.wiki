@@ -1,9 +1,19 @@
 ### Roadmap
 
+#### Game
+
 * Critters
+* Railway carts!?
+
+#### Interface
+
 * Customizable UI
-* Jazz website
 * Screenshots (will give 3d block images)
+* Bezier curves
+
+#### External
+
+* Jazz website
 
 #### Edouard
 
@@ -25,12 +35,19 @@
 * Inventory / chests (blocks, entities, ...)
 * Share screen!?
 * Upload all my demo zones
-* Floliage
+* Foliage
 * Non sinking swimming
 * Some way to experiment history
 * Friends
 * Party
 * Accounts
+* Map!?
+* Spells and abilities
+* Quests (at least basic support for scripts)
+* Leveling
+* Pets
+* Looting
+* Trade
 
 #### Sirius
 
