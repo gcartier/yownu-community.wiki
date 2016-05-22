@@ -48,6 +48,8 @@
 * Pets
 * Looting
 * Trade
+* Combat
+* Battlegrounds (skirmishes)
 
 #### Sirius
 
