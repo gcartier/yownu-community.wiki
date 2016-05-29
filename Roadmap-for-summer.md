@@ -75,7 +75,9 @@
 
 #### Generation
 
-#### Mining / Crafting
+#### Mining
+
+#### Crafting
 
 #### Assets
 
