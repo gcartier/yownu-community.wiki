@@ -2,14 +2,11 @@
 
 #### Game
 
-* Critters
 * Railway carts!?
 
 #### Interface
 
 * Customizable UI
-* Screenshots (will give 3d block images)
-* Bezier curves
 
 #### External
 
@@ -29,7 +26,6 @@
 * Instances
 * Serve assets (fix orb regressions and we could have a no copyright problem server)
 * Look at everything in Yownu's world that should be server side
-* Smooth interpolation of other players
 * Entities
 * Inventory / chests (blocks, entities, ...)
 * Upload all my demo zones
@@ -40,7 +36,6 @@
 * Accounts
 * Map!?
 * Spells and abilities
-* Looting
 * Trade
 
 #### Sirius
@@ -78,13 +73,11 @@
 
 #### Yownu
 
-* Planets
-* Perlin
 * Tutorial
 
 #### AeC
 
 * Solution to sounds
 * Easy way to remove water and lava
-* Keep in mind mouse difficulty of new generation (even simple click without moving)
+* Keep in mind mouse difficulty of new kid generation (even simple click without moving)
 * Improve load time
