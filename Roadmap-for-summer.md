@@ -31,25 +31,17 @@
 * Look at everything in Yownu's world that should be server side
 * Smooth interpolation of other players
 * Entities
-* Missiles
 * Inventory / chests (blocks, entities, ...)
-* Share screen!?
 * Upload all my demo zones
 * Foliage
 * Non sinking swimming
-* Some way to experiment history
 * Friends
 * Party
 * Accounts
 * Map!?
 * Spells and abilities
-* Quests (at least basic support for scripts)
-* Leveling
-* Pets
 * Looting
 * Trade
-* Combat
-* Battlegrounds (skirmishes)
 
 #### Sirius
 
@@ -71,14 +63,6 @@
 
 * Mathematical treasure hunt
 
-#### Pathing
-
-#### Generation
-
-#### Mining
-
-#### Crafting
-
 #### Assets
 
 * Everything user extensible
@@ -86,21 +70,17 @@
 #### Minecraft
 
 * Fix water rendering
-* Ghost-like free camera!?
 
 #### World
 
 * Constant memory sectors, areas, ...
 * Lose velocity when hitting wall to enable easy jumping on blocks
-* Port to Unix!?
 
 #### Yownu
 
 * Planets
 * Perlin
 * Tutorial
-
-#### Effects
 
 #### AeC
 
