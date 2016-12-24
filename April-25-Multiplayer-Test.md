@@ -19,7 +19,7 @@ or
 
 Press Multiplayer and then New
 * Choose an avatar
-* Server Name: anything you want
+* Client Name: anything you want
 * Server Address: centro.iro.umontreal.ca
 * Server Port: 50000
 * Avatar Name: any name your want (see note below)
