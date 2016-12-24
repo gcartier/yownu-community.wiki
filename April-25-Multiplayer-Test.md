@@ -9,7 +9,7 @@ At this stage Yownu is not ready to be shared publicly, especially since for dev
 #### Download
 * Mac: https://www.dropbox.com/s/e3lhir61g3sobkt/Yownu.dmg?dl=0
 * Windows: https://www.dropbox.com/s/8h27yjt829xcaem/Yownu%20Setup.exe?dl=0
-* Unix: Yownu's code is almost entirely multi-platform but OpenGL still needs to be integrated on Unix.
+* Unix: Yownu works on Unix but there is no installer yet.
 
 #### Logging in
 
